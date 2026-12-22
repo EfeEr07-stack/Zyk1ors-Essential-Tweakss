@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "zyk1or",
+  "version": "1.1.0",
+  "name": "Zyk1or's Essential Tweaks",
+  "environment": "client",
+  "entrypoints": { "client": ["de.zyk1or.tweaks.Zyk"] },
+  "mixins": ["zyk1or.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.1", "fabric-api": "*", "java": ">=21" }
+}
